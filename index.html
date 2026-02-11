@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Appointment system</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Hospital appointment managment system</h1>
+    </header>
+    <main>
+    
+        <div class="container">
+            <h2>Book Appointment</h2>
+            <form id="form">
+                <label for="name">Patient Name</label>
+                <input type="text" name="name" id="name" class="input" autocomplete="on">
+                <p>Selcet your gender</p>
+                <input type="radio" id="male" name="gender" value="male" class="gender">
+                <label for="male" class="lg">Male</label><br>
+                <input type="radio" name="gender" id="female" value="female" class="gender">
+                <label for="female" class="lg">Female</label>
+                <label for="age">Age</label>
+                <input type="number" name="age" id="age" class="input" autocomplete="on">
+                <label for="phone">Phone Number</label>
+                <input type="text" name="phone" id="phone" autocomplete="on">
+                <label for="doctors">Select Doctor</label>
+                <select id="select">
+                    <option value="">-- Select doctor --</option>
+                    <option value="Dr. Ahmed (Cardiology)">Dr. Ahmed (Cardiology)</option>
+                    <option value="Dr. Ali (Dentist)">Dr. Ali (Dentist)</option>
+                    <option value="Dr. Fatima (General)">Dr. Fatima (General)</option>
+                    <option value="Dr.Salma (Neurology)">Dr.Salma (Neurology)</option>
+                </select>
+                <label for="date">Appointment Date</label>
+                <input type="date" id="date" >
+                <label for="time">Appointment Time</label>
+                <input type="time" id="time">
+                <button type="submit">Book Appointment</button>
+            </form>
+            <p id="message"></p>
+        </div>
+         
+            <h2>Booked Appointment</h2>
+            <ul id="list"></ul>
+    
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
